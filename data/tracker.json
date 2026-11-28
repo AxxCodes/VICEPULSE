@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:17:59.952Z",
+  "updated": "2026-11-28T22:30:44.831Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,28 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-28-foxhound-v08-audio-cutscenes",
+      "date": "2026-11-28",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Public release notes and timed cutscene measurements",
+      "title": "foxhound v0.8 restores GTA VI radio and phone audio",
+      "dek": "The release also reduces two sources of cutscene stalls. One transition still took 3.3 seconds for a single frame.",
+      "body": [
+        "foxhound published v0.8 on November 28. The release notes report working audio for TVs, phone calls and in-world radio, as well as restored reverb. The project credits Yve’s work in VIctory-NVIDIA. Some stereo streams and short audio clips remain silent, and phones still show a black screen when playing video.",
+        "The maintainer’s RTX 4070 SUPER test used the Series X profile at 1440p output with DLSS Quality. Before the first cut, the reported frame time was 33.3 ms, equivalent to 30 FPS. Across the next 80 seconds, 150 of 2,487 frames took over 50 ms, including 18 over 100 ms. The transition itself recorded one 3.3-second frame. The release notes give no generated-frame breakdown for this test. The earlier driving benchmark was a separate test with frame generation off.",
+        "The release also changes how textures are admitted when VRAM is nearly full. The maintainer has yet to confirm that change on the PCs whose owners reported crashes. The new logs record slow frames alongside frame-time percentiles, giving future tests a way to show how often visible stalls occur.",
+        "VICEPULSE added the release findings to foxhound’s Race entry. VIctory-NVIDIA still leads at 90%. The next evidence review is November 29 at 8 p.m. Martinique time. December 1–7 remains a low-confidence watch window for a qualifying community build, and the release date is unknown."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · foxhound",
+          "title": "v0.8 audio changes, cutscene timings and known issues",
+          "url": "https://github.com/readmet3xt-lab/foxhound/releases/tag/v0.8"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-radeon-780m-victory-reloaded-frame-generation",
       "date": "2026-11-28",
@@ -4274,16 +4296,18 @@
       "fpsNote": "About 30 rendered FPS at the median frame time for scripted driving with frame generation off. An earlier heavier played sequence ran at 16–21 FPS.",
       "sessionNote": "26-minute launcher run, with roughly 20 minutes of scripted driving. The report gives no explicit crash count.",
       "highlights": [
-        "Dated notes document the route, graphics settings and the one-second sampling method"
+        "Dated notes document the route, graphics settings and the one-second sampling method",
+        "v0.8 restores reported TV, phone and in-world radio audio. Some streams remain silent."
       ],
       "blockers": [
-        "The driving benchmark covers one PC and warmed pipelines. It does not show sustained 30 rendered FPS in heavier gameplay."
+        "The driving benchmark covers one PC and warmed pipelines. It does not show sustained 30 rendered FPS in heavier gameplay.",
+        "The v0.8 cutscene test still recorded a 3.3-second frame at a transition."
       ],
       "verification": "self-reported",
       "assessedAt": "2026-11-28",
       "assessedBy": "manual",
       "checked": "Published benchmark settings and release notes",
-      "link": "news/2026-11-28-foxhound-driving-test-victory-input.html",
+      "link": "news/2026-11-28-foxhound-v08-audio-cutscenes.html",
       "proof": {
         "label": "Published driving test",
         "url": "https://github.com/readmet3xt-lab/foxhound/blob/7c535276b136b3bf4542cebdf208c78747732fee/README.md#where-it-stands"
@@ -4293,7 +4317,7 @@
         "forks": 36,
         "openIssues": 14,
         "createdAt": "2026-11-26T21:26:45Z",
-        "pushedAt": "2026-11-28T10:57:59Z"
+        "pushedAt": "2026-11-28T21:37:42Z"
       }
     },
     {

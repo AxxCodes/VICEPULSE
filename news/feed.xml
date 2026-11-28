@@ -5,8 +5,16 @@
   <link>https://axxcodes.github.io/VICEPULSE/news/</link>
   <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 20:17:59 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 22:30:44 GMT</lastBuildDate>
   <atom:link href="https://axxcodes.github.io/VICEPULSE/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>foxhound v0.8 restores GTA VI radio and phone audio</title>
+    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-28-foxhound-v08-audio-cutscenes.html</link>
+    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-28-foxhound-v08-audio-cutscenes.html</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Port</category>
+    <description>The release also reduces two sources of cutscene stalls. One transition still took 3.3 seconds for a single frame.</description>
+  </item>
   <item>
     <title>Radeon 780M fork briefly renders GTA VI’s world on a 16 GB laptop</title>
     <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-28-radeon-780m-victory-reloaded-frame-generation.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Port</category>
     <description>A new 17-second clip shows bright light on Lucia and visible ceiling lamps, while much of the room stays almost black. The exact build is unconfirmed.</description>
-  </item>
-  <item>
-    <title>The next GTA VI PC milestone is a crash-free session</title>
-    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-24-stable-play-checkpoint.html</link>
-    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-24-stable-play-checkpoint.html</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Port</category>
-    <description>VICEPULSE is watching for a documented 30-minute gameplay run after a fast jump from menus to the game world.</description>
   </item>
 </channel>
 </rss>
