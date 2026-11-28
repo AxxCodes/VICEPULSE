@@ -5,8 +5,16 @@
   <link>https://axxcodes.github.io/VICEPULSE/news/</link>
   <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 15:07:32 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 16:17:26 GMT</lastBuildDate>
   <atom:link href="https://axxcodes.github.io/VICEPULSE/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime</title>
+    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-28-victory-4080super-unattended-uptime.html</link>
+    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-28-victory-4080super-unattended-uptime.html</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Port</category>
+    <description>Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.</description>
+  </item>
   <item>
     <title>foxhound logs near 30 rendered FPS over 20 minutes of scripted GTA VI driving</title>
     <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-28-foxhound-driving-test-victory-input.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Port</category>
     <description>A private build based on VIctory and XCL lets a player walk around and talk to NPCs, very slowly. A video shows the opening scenes in flat colours, without lighting.</description>
-  </item>
-  <item>
-    <title>Exclusive: XCL reports 30 fps in GTA VI but won&#39;t say if it&#39;s past the menus</title>
-    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-24-xcl-30fps-in-game.html</link>
-    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-24-xcl-30fps-in-game.html</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Port</category>
-    <description>The team refused to say more for fear of being nuked, but hinted to one of our members that it&#39;s working really well. Update: testers&#39; reports now show it loading into the world.</description>
   </item>
 </channel>
 </rss>

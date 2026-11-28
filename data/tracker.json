@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:07:32.761Z",
+  "updated": "2026-11-28T16:17:26.486Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,33 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-28-victory-4080super-unattended-uptime",
+      "date": "2026-11-28",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Dated maintainer results and run configuration",
+      "title": "Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime",
+      "dek": "Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.",
+      "body": [
+        "Victory-4080Super’s November 28 results say Run 13 stayed open in-game for 5 hours and 34 minutes and ended by choice without a crash. The test used an RTX 4080 SUPER at 3840 × 2160 with frame generation off. Two earlier runs on different revisions crashed around 11 minutes in. Their causes are still under investigation.",
+        "The maintainer left Run 13 unattended and gives no gameplay FPS average. The log’s frame counter showed about 9–11 FPS in the world in that state. The earlier readings around 40 rendered FPS came from about two minutes in one area of a different, attended run. The reason for the gap is unknown.",
+        "The latest logging also narrows down the texture-streaming problem. In the instrumented samples, about 91–93% of the measured wait passed before the texture data arrived. That gives the maintainer a narrower part of the streaming path to investigate. Texture flashing and memory growth remain open issues.",
+        "VICEPULSE has added the uptime result to the Watchlist entry. The qualifying target still requires extended gameplay around 30 rendered FPS on a public build, repeated on another PC. The next evidence review remains November 29 at 8 p.m. Martinique time. December 1–7 is a low-confidence watch window, and the release date is unknown."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · Victory-4080Super",
+          "title": "November 28 results for Runs 11–13",
+          "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/RESULTS.md#run-13--the-wait-split"
+        },
+        {
+          "outlet": "GitHub · Victory-4080Super",
+          "title": "Run 13 build and test configuration",
+          "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/README.md#state-of-this-fork"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-foxhound-driving-test-victory-input",
       "date": "2026-11-28",
@@ -4130,7 +4157,7 @@
       "basedOn": [
         "vice-tay"
       ],
-      "summary": "Public fork tuned for RTX 4080 SUPER. Three in-world readings around 40 rendered FPS cover about two minutes in one area during a 36-minute, crash-free run at 4K output.",
+      "summary": "Run 13 stayed open for 5 hours 34 minutes unattended and ended cleanly. Earlier in-world readings around 40 rendered FPS cover about two minutes of a separate run.",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -4138,20 +4165,22 @@
         "world": 1
       },
       "highlights": [
-        "The test used frame generation off. The three readings have 1% lows of 29–31 FPS."
+        "Run 13 used an RTX 4080 SUPER at 4K with frame generation off",
+        "Earlier 4K overlay readings from about two minutes in one area reached about 40 rendered FPS"
       ],
       "blockers": [
-        "No session-wide FPS average or repeat on a second PC. Texture streaming and flashing remain."
+        "The unattended log read about 9–11 FPS in-world. Session-wide gameplay FPS and reproduction on another PC remain unverified."
       ],
       "verification": "self-reported",
       "assessedAt": "2026-11-28",
       "assessedBy": "manual",
-      "checked": "Dated measurements and build settings",
-      "link": "news/2026-11-28-victory-4080super-40-fps-samples.html",
+      "checked": "Dated run results, duration and configuration",
+      "link": "news/2026-11-28-victory-4080super-unattended-uptime.html",
       "proof": {
-        "label": "Run 10 results",
-        "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/7a719f5d148a9f6658ff586f8fa032af81464b0e/RESULTS.md#run-10--november-27-2026"
-      }
+        "label": "Published Run 13 results",
+        "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/RESULTS.md#run-13--the-wait-split"
+      },
+      "sessionNote": "The November 28 unattended run ended by choice. Two earlier revisions crashed around 11 minutes in."
     },
     {
       "id": "victory-nvidia-linux",
