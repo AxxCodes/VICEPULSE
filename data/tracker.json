@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:53:29.692Z",
+  "updated": "2026-11-28T20:17:59.952Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,33 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-28-radeon-780m-victory-reloaded-frame-generation",
+      "date": "2026-11-28",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Dated run measurements and frame-generation test notes",
+      "title": "Radeon 780M fork briefly renders GTA VI’s world on a 16 GB laptop",
+      "dek": "Both Radeon runs lost the GPU device within 11 seconds of entering the world. A separate RTX 4090 test reports 24.5 rendered FPS and 49.0 displayed FPS.",
+      "body": [
+        "The VIctory-cycle-vi maintainer published two runs that briefly rendered the opening world on a Ryzen 7 8840HS laptop with integrated Radeon 780M graphics and 16 GB of shared system memory. The tests reached the world after 71 and 85 seconds. Both lost the GPU device 8–11 seconds later. One logged cutscene ran at about 0.7 FPS while Windows paged heavily to the SSD. That figure describes the cutscene, and the report gives no measured player-controlled FPS.",
+        "The low-memory profile used about 1.1–1.3 GB less private memory and 1.2–1.6 GB less GPU shared memory than the upstream baseline at the title screen in an earlier comparison. Those measurements describe startup. The two world-rendering runs still peaked around 14 GB of private memory and exhausted the reported graphics memory budget.",
+        "On separate hardware, VIctory-reloaded logged 24.5 rendered FPS and 49.0 displayed FPS in a trial with AMD frame generation on an RTX 4090. The test used a fixed 50 Hz display mode, and the extra frames come from interpolation. Its maintainer reported about 20–25 ms of added latency. These figures describe the frame-generation trial and are separate from its earlier prologue-cell benchmark.",
+        "VIctory-cycle-vi joins the VICEPULSE Watchlist. VIctory-NVIDIA remains the Race leader at 90%. The next evidence review is November 29 at 8 p.m. Martinique time. December 1–7 remains a low-confidence watch window for a qualifying community build, and the release date is unknown."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · VIctory-cycle-vi",
+          "title": "November 28 Radeon 780M memory and world-rendering results",
+          "url": "https://github.com/arnoudstorm/VIctory-cycle-vi/blob/6079cae4adfa81c1a603508662dd1e583d1a4009/docs/laptop-780m-2026-11-28.md#final-cycle-round-26-free-ram-then-the-paging-aware-guard"
+        },
+        {
+          "outlet": "GitHub · VIctory-reloaded",
+          "title": "Rendered and displayed FPS in a frame-generation trial",
+          "url": "https://github.com/Biskwit/VIctory-reloaded/blob/be3951802fca9af48f4ffa864425d30d293e062e/README.md#frame-generation-and-pc-upscaling"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-victory-4080super-unattended-uptime",
       "date": "2026-11-28",
@@ -4136,7 +4163,8 @@
         "world": 1
       },
       "highlights": [
-        "Published game-log FPS from repeat tests in the prologue cell"
+        "Published game-log FPS from repeat tests in the prologue cell",
+        "Separate frame-generation trial reports 24.5 rendered FPS and 49.0 displayed FPS on an RTX 4090."
       ],
       "blockers": [
         "The measured session covers one scene. Frame generation and crash behavior are unspecified."
@@ -4149,7 +4177,7 @@
         "label": "Prologue-cell measurements",
         "url": "https://github.com/Biskwit/VIctory-reloaded/blob/0768c1f121cf3956d581682f4cef334a165b89e5/README.md#measurements"
       },
-      "link": "news/2026-11-28-victory-reloaded-cell-rdna-long-run.html"
+      "link": "news/2026-11-28-radeon-780m-victory-reloaded-frame-generation.html"
     },
     {
       "id": "victory-4080super",
@@ -4266,6 +4294,40 @@
         "openIssues": 14,
         "createdAt": "2026-11-26T21:26:45Z",
         "pushedAt": "2026-11-28T10:57:59Z"
+      }
+    },
+    {
+      "id": "victory-cycle-vi",
+      "name": "VIctory-cycle-vi",
+      "repo": "arnoudstorm/VIctory-cycle-vi",
+      "branch": "main",
+      "tier": "watchlist",
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "basedOn": [
+        "victory-nvidia"
+      ],
+      "summary": "Radeon 780M laptop fork reports brief opening-world rendering in two runs on a 16 GB machine.",
+      "gta": {
+        "loads": 1,
+        "boots": 1,
+        "menu": 1,
+        "world": 1
+      },
+      "highlights": [
+        "Dated logs record two runs reaching the opening world with integrated graphics"
+      ],
+      "blockers": [
+        "The GPU device was lost 8–11 seconds after world entry. The reported cutscene ran at about 0.7 FPS under heavy paging."
+      ],
+      "verification": "self-reported",
+      "assessedAt": "2026-11-28",
+      "assessedBy": "manual",
+      "checked": "Published laptop results",
+      "link": "news/2026-11-28-radeon-780m-victory-reloaded-frame-generation.html",
+      "proof": {
+        "label": "Radeon 780M run report",
+        "url": "https://github.com/arnoudstorm/VIctory-cycle-vi/blob/6079cae4adfa81c1a603508662dd1e583d1a4009/docs/laptop-780m-2026-11-28.md#final-cycle-round-26-free-ram-then-the-paging-aware-guard"
       }
     }
   ],
