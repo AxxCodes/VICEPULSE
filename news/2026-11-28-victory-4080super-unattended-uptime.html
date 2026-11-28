@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime · VICEPULSE</title>
-  <meta name="description" content="Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.">
+  <meta name="description" content="Run 13 ended cleanly on one RTX 4080 SUPER. Revised results show both the unattended run and the earlier attended test fell to about 11 FPS in-world.">
   <link rel="canonical" href="https://axxcodes.github.io/VICEPULSE/news/2026-11-28-victory-4080super-unattended-uptime.html">
   <meta name="robots" content="max-image-preview:large">
   <meta property="og:site_name" content="VICEPULSE">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://axxcodes.github.io/VICEPULSE/news/2026-11-28-victory-4080super-unattended-uptime.html">
   <meta property="og:title" content="Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime · VICEPULSE">
-  <meta property="og:description" content="Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.">
+  <meta property="og:description" content="Run 13 ended cleanly on one RTX 4080 SUPER. Revised results show both the unattended run and the earlier attended test fell to about 11 FPS in-world.">
   <meta property="og:image" content="https://axxcodes.github.io/VICEPULSE/assets/img/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@
  "@context": "https://schema.org",
  "@type": "NewsArticle",
  "headline": "Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime",
- "description": "Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.",
+ "description": "Run 13 ended cleanly on one RTX 4080 SUPER. Revised results show both the unattended run and the earlier attended test fell to about 11 FPS in-world.",
  "datePublished": "2026-11-28",
  "dateModified": "2026-11-28",
  "image": [
@@ -48,7 +48,7 @@
   "url": "https://axxcodes.github.io/VICEPULSE/"
  },
  "citation": [
-  "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/RESULTS.md#run-13--the-wait-split",
+  "https://github.com/jzvgrow-dot/Victory-4080Super/blob/71ec1caa0f327a05436d39bbc35f569bb9a7139b/RESULTS.md#run-13--the-wait-split",
   "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/README.md#state-of-this-fork"
  ],
  "isPartOf": {
@@ -82,17 +82,17 @@
         <p class="meta">Port · <time datetime="2026-11-28">28 November 2026</time></p>
         <h1>Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime</h1>
         <span class="vp-verified">Confirmed by VICEPULSE · Dated maintainer results and run configuration</span>
-        <p class="dek">Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.</p>
+        <p class="dek">Run 13 ended cleanly on one RTX 4080 SUPER. Revised results show both the unattended run and the earlier attended test fell to about 11 FPS in-world.</p>
         
         <div class="article">
           <p>Victory-4080Super’s November 28 results say Run 13 stayed open in-game for 5 hours and 34 minutes and ended by choice without a crash. The test used an RTX 4080 SUPER at 3840 × 2160 with frame generation off. Two earlier runs on different revisions crashed around 11 minutes in. Their causes are still under investigation.</p>
-          <p>The maintainer left Run 13 unattended and gives no gameplay FPS average. The log’s frame counter showed about 9–11 FPS in the world in that state. The earlier readings around 40 rendered FPS came from about two minutes in one area of a different, attended run. The reason for the gap is unknown.</p>
-          <p>The latest logging also narrows down the texture-streaming problem. In the instrumented samples, about 91–93% of the measured wait passed before the texture data arrived. That gives the maintainer a narrower part of the streaming path to investigate. Texture flashing and memory growth remain open issues.</p>
+          <p>November 28 update: The maintainer corrected an earlier comparison of telemetry counters. With frame generation off, the window’s presented FPS and overlay’s rendered FPS agreed when both were recorded during Run 10. In the unattended Run 13, the presented rate settled at about 11 FPS in-world for roughly five hours. The attended Run 10 also fell from 31 to 11 FPS across its final samples. Its earlier readings around 40 rendered FPS still cover only about two minutes in one area.</p>
+          <p>The cause of the late-run slowdown remains under investigation. The maintainer is looking at texture processing and host memory pressure. In a separate streaming measurement, about 91–93% of the sampled wait passed before the texture data arrived. Texture flashing and memory growth remain open issues.</p>
           <p>VICEPULSE has added the uptime result to the Watchlist entry. The qualifying target still requires extended gameplay around 30 rendered FPS on a public build, repeated on another PC. The next evidence review remains November 29 at 8 p.m. Martinique time. December 1–7 is a low-confidence watch window, and the release date is unknown.</p>
         </div>
         <div class="sources">
           <h2>Sources</h2>
-          <ul><li><a href="https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/RESULTS.md#run-13--the-wait-split" target="_blank" rel="noopener">GitHub · Victory-4080Super: November 28 results for Runs 11–13</a></li><li><a href="https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/README.md#state-of-this-fork" target="_blank" rel="noopener">GitHub · Victory-4080Super: Run 13 build and test configuration</a></li></ul>
+          <ul><li><a href="https://github.com/jzvgrow-dot/Victory-4080Super/blob/71ec1caa0f327a05436d39bbc35f569bb9a7139b/RESULTS.md#run-13--the-wait-split" target="_blank" rel="noopener">GitHub · Victory-4080Super: Revised November 28 results and late-run frame rates</a></li><li><a href="https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/README.md#state-of-this-fork" target="_blank" rel="noopener">GitHub · Victory-4080Super: Run 13 build and test configuration</a></li></ul>
           <p class="fine">Based on the linked sources.</p>
         </div>
       </div>

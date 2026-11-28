@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:17:26.486Z",
+  "updated": "2026-11-28T18:53:29.692Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -22,18 +22,18 @@
       "by": "sources",
       "checked": "Dated maintainer results and run configuration",
       "title": "Victory-4080Super reports 5 hours 34 minutes of unattended GTA VI uptime",
-      "dek": "Run 13 ended cleanly on one RTX 4080 SUPER. Its log showed about 9–11 FPS in the world during the unattended test.",
+      "dek": "Run 13 ended cleanly on one RTX 4080 SUPER. Revised results show both the unattended run and the earlier attended test fell to about 11 FPS in-world.",
       "body": [
         "Victory-4080Super’s November 28 results say Run 13 stayed open in-game for 5 hours and 34 minutes and ended by choice without a crash. The test used an RTX 4080 SUPER at 3840 × 2160 with frame generation off. Two earlier runs on different revisions crashed around 11 minutes in. Their causes are still under investigation.",
-        "The maintainer left Run 13 unattended and gives no gameplay FPS average. The log’s frame counter showed about 9–11 FPS in the world in that state. The earlier readings around 40 rendered FPS came from about two minutes in one area of a different, attended run. The reason for the gap is unknown.",
-        "The latest logging also narrows down the texture-streaming problem. In the instrumented samples, about 91–93% of the measured wait passed before the texture data arrived. That gives the maintainer a narrower part of the streaming path to investigate. Texture flashing and memory growth remain open issues.",
+        "November 28 update: The maintainer corrected an earlier comparison of telemetry counters. With frame generation off, the window’s presented FPS and overlay’s rendered FPS agreed when both were recorded during Run 10. In the unattended Run 13, the presented rate settled at about 11 FPS in-world for roughly five hours. The attended Run 10 also fell from 31 to 11 FPS across its final samples. Its earlier readings around 40 rendered FPS still cover only about two minutes in one area.",
+        "The cause of the late-run slowdown remains under investigation. The maintainer is looking at texture processing and host memory pressure. In a separate streaming measurement, about 91–93% of the sampled wait passed before the texture data arrived. Texture flashing and memory growth remain open issues.",
         "VICEPULSE has added the uptime result to the Watchlist entry. The qualifying target still requires extended gameplay around 30 rendered FPS on a public build, repeated on another PC. The next evidence review remains November 29 at 8 p.m. Martinique time. December 1–7 is a low-confidence watch window, and the release date is unknown."
       ],
       "sources": [
         {
           "outlet": "GitHub · Victory-4080Super",
-          "title": "November 28 results for Runs 11–13",
-          "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/RESULTS.md#run-13--the-wait-split"
+          "title": "Revised November 28 results and late-run frame rates",
+          "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/71ec1caa0f327a05436d39bbc35f569bb9a7139b/RESULTS.md#run-13--the-wait-split"
         },
         {
           "outlet": "GitHub · Victory-4080Super",
@@ -83,7 +83,7 @@
       "title": "Victory-4080Super reports around 40 rendered FPS in a two-minute GTA VI sample",
       "dek": "The 4K readings came from one area during a 36-minute run. A separate Proton fork reports a 33 FPS mean in its own boat-mission test.",
       "body": [
-        "Victory-4080Super’s November 27 Run 10 lasted 36 minutes and ended without a reported crash. On an RTX 4080 SUPER with frame generation off and 3840 × 2160 output, its in-game overlay showed 40.9, 38.4 and 40.1 rendered FPS, with 1% lows of 29–31 FPS. Those three readings span about two minutes in one area. The report gives no session-wide FPS average.",
+        "Victory-4080Super’s November 27 Run 10 lasted 36 minutes and ended without a reported crash. On an RTX 4080 SUPER with frame generation off and 3840 × 2160 output, its in-game overlay showed 40.9, 38.4 and 40.1 rendered FPS, with 1% lows of 29–31 FPS. Those three readings span about two minutes in one area. The report gives no session-wide FPS average. Updated November 28: The maintainer’s revised results show the presented rate fell from 31 to 11 FPS across the final samples of this same attended run. Frame generation was off.",
         "An earlier run on the same PC lasted about 87 minutes and showed 38.1 rendered FPS in one night-city reading. Some overlay samples had single-digit 1% lows when the world failed to stream around the camera. The newer run still showed flat character textures and intermittent flashing.",
         "Separately, the Linux fork of VIctory-NVIDIA reports a rise from 30.8 to 33.0 FPS mean across alternating windows in one run of the boat mission on an RTX 5070 Ti under Proton. The comparison isolates a setting that held GPU clocks up between submissions. The notes give no separate generated-frame count or continuous near-30 FPS duration for that run.",
         "Victory-4080Super joins the Watchlist and the Proton fork enters the Race on its reported gameplay test. VIctory-NVIDIA still leads at 90%. A timed near-30 rendered FPS result across heavier scenes with repeatable results on another PC is still needed. The next evidence review is November 29 at 8 p.m. Martinique time. The December 1–7 watch window remains low confidence, and the release date is unknown."
@@ -93,6 +93,11 @@
           "outlet": "GitHub · Victory-4080Super",
           "title": "Run 10 overlay readings, duration and texture findings",
           "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/7a719f5d148a9f6658ff586f8fa032af81464b0e/RESULTS.md#run-10--november-27-2026"
+        },
+        {
+          "outlet": "GitHub · Victory-4080Super",
+          "title": "Revised November 28 results and late-run frame rates",
+          "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/71ec1caa0f327a05436d39bbc35f569bb9a7139b/RESULTS.md#run-13--the-wait-split"
         },
         {
           "outlet": "GitHub · VIctory-NVIDIA Linux fork",
@@ -4157,7 +4162,7 @@
       "basedOn": [
         "vice-tay"
       ],
-      "summary": "Run 13 stayed open for 5 hours 34 minutes unattended and ended cleanly. Earlier in-world readings around 40 rendered FPS cover about two minutes of a separate run.",
+      "summary": "Run 13 stayed open unattended for 5 hours 34 minutes and ended cleanly. Revised results show around 11 FPS late in both Run 13 and the earlier attended Run 10.",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -4169,7 +4174,7 @@
         "Earlier 4K overlay readings from about two minutes in one area reached about 40 rendered FPS"
       ],
       "blockers": [
-        "The unattended log read about 9–11 FPS in-world. Session-wide gameplay FPS and reproduction on another PC remain unverified."
+        "Late-run performance fell to about 11 FPS even with the tester present. The cause and reproduction on another PC remain unverified."
       ],
       "verification": "self-reported",
       "assessedAt": "2026-11-28",
@@ -4177,8 +4182,8 @@
       "checked": "Dated run results, duration and configuration",
       "link": "news/2026-11-28-victory-4080super-unattended-uptime.html",
       "proof": {
-        "label": "Published Run 13 results",
-        "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/9875998923e63c1f9fbf3d73bb99b240312bbedb/RESULTS.md#run-13--the-wait-split"
+        "label": "Revised results and late-run frame rates",
+        "url": "https://github.com/jzvgrow-dot/Victory-4080Super/blob/71ec1caa0f327a05436d39bbc35f569bb9a7139b/RESULTS.md#run-13--the-wait-split"
       },
       "sessionNote": "The November 28 unattended run ended by choice. Two earlier revisions crashed around 11 minutes in."
     },
