@@ -5,8 +5,16 @@
   <link>https://axxcodes.github.io/VICEPULSE/news/</link>
   <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 29 Nov 2026 04:20:39 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 15:33:53 GMT</lastBuildDate>
   <atom:link href="https://axxcodes.github.io/VICEPULSE/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>VIctory-NVIDIA reports 25+ FPS with ray tracing enabled</title>
+    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-29-victory-nvidia-ray-tracing.html</link>
+    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-29-victory-nvidia-ray-tracing.html</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Port</category>
+    <description>The RTX 5070 result is a maintainer report. New foxhound and VI-BR-PORT releases add frame-time and 8 GB GPU results.</description>
+  </item>
   <item>
     <title>VI-BR-PORT ships its first launcher as laptop tests report 8–12 FPS medians</title>
     <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-29-vi-br-launcher-laptop-benchmarks.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Takedown</category>
     <description>GitHub says the notice was processed against a network of 3,007 repositories, including the original.</description>
-  </item>
-  <item>
-    <title>GTA VI PC tracker now scores rendering, frame rate and stability</title>
-    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-24-gameplay-score-revamp.html</link>
-    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-24-gameplay-score-revamp.html</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Port</category>
-    <description>The new leaderboard separates getting into the game from correct graphics, sustained 30 FPS and crash-free sessions.</description>
   </item>
 </channel>
 </rss>

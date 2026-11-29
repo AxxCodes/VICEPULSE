@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:20:39Z",
+  "updated": "2026-11-29T15:33:53Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,38 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-29-victory-nvidia-ray-tracing",
+      "date": "2026-11-29",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Public release notes and frame-time comparisons",
+      "title": "VIctory-NVIDIA reports 25+ FPS with ray tracing enabled",
+      "dek": "The RTX 5070 result is a maintainer report. New foxhound and VI-BR-PORT releases add frame-time and 8 GB GPU results.",
+      "body": [
+        "VIctory-NVIDIA’s November 29 release reports more than 25 FPS in gameplay with ray tracing on, using an RTX 5070 12 GB, the Series X profile and DLSS. The maintainer compares it with 9–14 FPS previously. The release does not specify the route, test duration or frame-generation state for this figure. It also adds generic USB controller support and changes how the runtime handles GPU memory pressure.",
+        "foxhound v0.8.1 reports a median frame time of 33.5 ms versus 36.8 ms in an 80-second opening comparison. Frames over 50 ms fell from 102 to 87 in that test.",
+        "VI-BR-PORT v0.1.1 reports 18–20 FPS in the prison and boat sections on an 8 GB RTX 4060 Ti using the Series X profile. The release describes improvements to shadows and boat wake rendering. With optional DLSS enabled, three of eight boat runs crashed.",
+        "VICEPULSE now puts the first qualifying community build in a December 8–21 window, with low confidence. A qualifying build needs about 30 rendered FPS through at least 30 minutes of crash-free gameplay, including heavier scenes, on two PCs running the same public revision."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · VIctory-NVIDIA",
+          "title": "November 29 release and ray-tracing result",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01"
+        },
+        {
+          "outlet": "GitHub · foxhound",
+          "title": "v0.8.1 frame-time comparison",
+          "url": "https://github.com/readmet3xt-lab/foxhound/releases/tag/v0.8.1"
+        },
+        {
+          "outlet": "GitHub · VI-BR-PORT",
+          "title": "v0.1.1 rendering results and DLSS crash count",
+          "url": "https://github.com/edsuuu/VI-BR-PORT/releases/tag/v0.1.1"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-vi-br-launcher-laptop-benchmarks",
       "date": "2026-11-29",
@@ -2439,6 +2471,14 @@
       "proof": {
         "label": "Merged NVIDIA work and test notes",
         "url": "https://github.com/xcl-dev/xcl/pull/3203"
+      },
+      "visuals": {
+        "color": 0.35,
+        "shaders": 0.3
+      },
+      "visualNotes": {
+        "color": "The RTX 5090 test shows a partially drawn world",
+        "shaders": "Some 3D pipelines work; mesh and minimap pipelines still fail"
       }
     },
     {
@@ -4088,29 +4128,40 @@
         "commits7d": 100,
         "mentions7d": 1
       },
-      "summary": "Public Race leader at 90%. Its maintainer reports mostly 26–30 rendered FPS in opening rooms. A separate open-world test on an RTX 4070 reports about 17 FPS over 25 minutes.",
-      "fpsNote": "About 20 FPS in community coverage; the README reports 26–30 rendered FPS in opening rooms.",
+      "summary": "November 29 release reports 25+ FPS in ray-traced play on an RTX 5070 with DLSS.",
+      "fpsNote": "Earlier 20 FPS assessment. New ray-tracing result is 25+ FPS, with no generated-frame breakdown.",
       "sessionNote": "The RTX 4070 test ran for 25 minutes. The tester did not specify crash behavior or frame generation for that run.",
       "highlights": [
         "Public project benchmark specifies test hardware and settings",
         "Frame generation is measured separately from rendered frames",
         "The fxceless maintainer reports about 17 FPS at 1440p on an RTX 4070 in a 25-minute open-world test",
         "Release v2026.11.27.8 improves lighting and texture rendering. Its maintainer warns of lower FPS.",
-        "November 28 release adds in-game mouse and keyboard rebinding and sensitivity adjustment"
+        "November 28 release adds in-game mouse and keyboard rebinding and sensitivity adjustment",
+        "New ray-tracing result is scoped to the maintainer’s test."
       ],
       "blockers": [
-        "No cited timed open-world test shows sustained 30 rendered FPS",
-        "The latest release has no timed benchmark in its release notes. The earlier opening-room test used ray tracing off."
+        "The 25+ FPS result has no timed route or generated-frame breakdown.",
+        "Heavy scenes and a repeat on a second PC still need timed testing."
       ],
       "verification": "self-reported",
-      "checked": "Public benchmark, test settings and dated maintainer report",
+      "checked": "Public release notes",
       "evidence": "Maintainer’s opening-room benchmark, community reporting and a separate timed open-world test by the fxceless maintainer",
-      "assessedAt": "2026-11-27",
+      "assessedAt": "2026-11-29",
       "assessedBy": "manual",
-      "link": "news/2026-11-27-fxceless-nvidia-open-world-test.html",
+      "link": "news/2026-11-29-victory-nvidia-ray-tracing.html",
       "proof": {
-        "label": "25-minute RTX 4070 open-world test",
-        "url": "https://github.com/fxceless/victory-fork/blob/2eade68cade9b2f8cd2511cc97328e83f58508c3/README.md"
+        "label": "November 29 maintainer release notes",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01"
+      },
+      "visuals": {
+        "color": 0.8,
+        "lighting": 0.75,
+        "shaders": 0.75
+      },
+      "visualNotes": {
+        "color": "Earlier opening scenes show textured characters and interiors",
+        "lighting": "Ray tracing runs in the latest reported gameplay test",
+        "shaders": "Opening and boat scenes render with working DLSS"
       }
     },
     {
@@ -4166,31 +4217,33 @@
       "tier": "tracked",
       "approach": "Compatibility layer",
       "target": "GTA VI only",
-      "summary": "Public fork tuned for 8 GB NVIDIA cards. Its November 27 notes report player control through the prison and boat sections on an RTX 4060 Ti.",
+      "summary": "v0.1.1 reports 18–20 FPS on an RTX 4060 Ti 8 GB in the prison and boat sections, with improved shadows and water.",
       "gta": {
         "loads": 1,
         "boots": 1,
         "menu": 1,
         "world": 1,
         "playable": 1,
-        "fps": 26.6
+        "fps": 19
       },
-      "fpsNote": "26.6–27.9 FPS reported from game logs in a scripted three-minute prison walk. A 70-second boat test reported 28.7–29.1 FPS.",
+      "fpsNote": "18–20 FPS in the prison and boat sections with the Series X profile.",
       "sessionNote": "Maintainer reports 4–12-minute test runs and one crash four minutes into a November 27 run.",
       "highlights": [
-        "Published Series S profile benchmarks at 1080p on an RTX 4060 Ti with 8 GB VRAM"
+        "Published Series S profile benchmarks at 1080p on an RTX 4060 Ti with 8 GB VRAM",
+        "Optional DLSS was used in eight boat runs, three of which crashed."
       ],
       "blockers": [
-        "Lighting and texture artifacts remain, and published tests cover one PC"
+        "Optional DLSS had three crashes in eight boat runs.",
+        "The new benchmark covers one PC."
       ],
       "verification": "self-reported",
-      "assessedAt": "2026-11-27",
+      "assessedAt": "2026-11-29",
       "assessedBy": "manual",
-      "checked": "Published benchmark and stability notes",
-      "link": "news/2026-11-27-vice-tay-and-vi-br-port-boat-tests.html",
+      "checked": "Public release notes",
+      "link": "news/2026-11-29-victory-nvidia-ray-tracing.html",
       "proof": {
-        "label": "November 27 benchmark",
-        "url": "https://github.com/edsuuu/VI-BR-PORT/blob/cf3394b681da15949d631b7f9fbc1407fff5bea2/README.md"
+        "label": "November 29 maintainer release notes",
+        "url": "https://github.com/edsuuu/VI-BR-PORT/releases/tag/v0.1.1"
       },
       "stats": {
         "stars": 185,
@@ -4198,6 +4251,16 @@
         "openIssues": 2,
         "createdAt": "2026-11-24T03:07:05Z",
         "pushedAt": "2026-11-27T23:30:24Z"
+      },
+      "visuals": {
+        "color": 0.65,
+        "lighting": 0.65,
+        "shaders": 0.7
+      },
+      "visualNotes": {
+        "color": "8 GB texture handling still lowers detail under pressure",
+        "lighting": "Reported shadows and indirect lighting in tested scenes",
+        "shaders": "Boat wake and temporal effects render in the release notes"
       }
     },
     {
@@ -4236,6 +4299,14 @@
       "proof": {
         "label": "Endurance results and logs",
         "url": "https://github.com/cocainebunnylaboratories/cblvictoryvi/blob/4bb264b5961bc13dea5984d71890ecef14f0ed56/results.md"
+      },
+      "visuals": {
+        "lighting": 0.55,
+        "shaders": 0.65
+      },
+      "visualNotes": {
+        "lighting": "Night scenes still show low-light artifacts",
+        "shaders": "Free roam renders, with dark patches on water"
       }
     },
     {
@@ -4391,7 +4462,7 @@
       "basedOn": [
         "marvis"
       ],
-      "summary": "Public Windows compatibility fork. Its maintainer reports a median near 30 rendered FPS over 20 minutes of scripted driving on a 12 GB RTX 4070 SUPER.",
+      "summary": "v0.8.1 cut the opening median frame time from 36.8 ms to 33.5 ms in an 80-second comparison.",
       "gta": {
         "loads": 1,
         "boots": 1,
@@ -4404,20 +4475,21 @@
       "sessionNote": "26-minute launcher run, with roughly 20 minutes of scripted driving. The report gives no explicit crash count.",
       "highlights": [
         "Dated notes document the route, graphics settings and the one-second sampling method",
-        "v0.8 restores reported TV, phone and in-world radio audio. Some streams remain silent."
+        "v0.8 restores reported TV, phone and in-world radio audio. Some streams remain silent.",
+        "v0.8.1 reports fewer frames over 50 ms in the opening comparison."
       ],
       "blockers": [
         "The driving benchmark covers one PC and warmed pipelines. It does not show sustained 30 rendered FPS in heavier gameplay.",
         "The v0.8 cutscene test still recorded a 3.3-second frame at a transition."
       ],
       "verification": "self-reported",
-      "assessedAt": "2026-11-28",
+      "assessedAt": "2026-11-29",
       "assessedBy": "manual",
-      "checked": "Published benchmark settings and release notes",
-      "link": "news/2026-11-28-foxhound-v08-audio-cutscenes.html",
+      "checked": "Public release notes",
+      "link": "news/2026-11-29-victory-nvidia-ray-tracing.html",
       "proof": {
-        "label": "Published driving test",
-        "url": "https://github.com/readmet3xt-lab/foxhound/blob/7c535276b136b3bf4542cebdf208c78747732fee/README.md#where-it-stands"
+        "label": "November 29 maintainer release notes",
+        "url": "https://github.com/readmet3xt-lab/foxhound/releases/tag/v0.8.1"
       },
       "stats": {
         "stars": 134,
@@ -4425,6 +4497,12 @@
         "openIssues": 14,
         "createdAt": "2026-11-26T21:26:45Z",
         "pushedAt": "2026-11-28T21:37:42Z"
+      },
+      "visuals": {
+        "shaders": 0.65
+      },
+      "visualNotes": {
+        "shaders": "Opening and driving scenes render with warmed pipelines; cutscene stalls remain"
       }
     },
     {

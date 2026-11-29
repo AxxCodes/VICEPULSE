@@ -531,7 +531,7 @@ function playChecks(e) {
   return [
     ...checks.rendering.map(({ key, progress }) => ({
       label: t(`metric.${key}`),
-      progress,
+      progress: e.visuals?.[key] == null ? null : progress,
       detail: e.visualNotes?.[key] || t(progress ? 'metric.sceneEstimate' : 'metric.noScene'),
     })),
     { label: t('metric.frameRate'), progress: checks.frameRate,
@@ -544,7 +544,7 @@ function playChecks(e) {
 }
 
 function metricPercent(progress) {
-  return `${pct(progress * 100)}%`;
+  return progress == null ? '—' : `${pct(progress * 100)}%`;
 }
 
 function checkList(e) {
@@ -552,7 +552,7 @@ function checkList(e) {
     <div data-state="${progress === 1 ? 'pass' : progress ? 'partial' : ''}">
       <dt>${esc(label)}</dt>
       <dd class="check-value">${metricPercent(progress)}</dd>
-      <dd class="check-meter" aria-hidden="true"><span style="--check-progress:${metricPercent(progress)}"></span></dd>
+      ${progress == null ? '' : `<dd class="check-meter" aria-hidden="true"><span style="--check-progress:${metricPercent(progress)}"></span></dd>`}
       <dd class="check-detail">${esc(detail)}</dd>
     </div>`).join('')}</dl>`;
 }
