@@ -148,7 +148,6 @@ async function refreshSnapshots(manual = false) {
 
 async function main() {
   await initI18n();
-  startForecast();
   window.addEventListener('scroll', () => $('#nav').classList.toggle('is-scrolled', window.scrollY > 8), { passive: true });
   $('#live-refresh').addEventListener('click', () => refreshSnapshots(true));
   bindControls();
@@ -172,6 +171,15 @@ function renderTracker(data) {
   }
 
   updateClock();
+  const reviewed = new Date(data.updated);
+  if (Number.isFinite(reviewed.getTime())) {
+    const time = $('#forecast-reviewed');
+    time.dateTime = reviewed.toISOString();
+    time.textContent = reviewed.toLocaleString(locale(), {
+      year: 'numeric', month: 'short', day: 'numeric',
+      hour: '2-digit', minute: '2-digit', timeZoneName: 'short',
+    });
+  }
   if (!previous || JSON.stringify(data.site) !== JSON.stringify(previous.site)) renderHeroArt(data.site || {});
   if (!previous || JSON.stringify(data.exe) !== JSON.stringify(previous.exe)) startCountdown(data.exe || {});
   renderOverall(data);
@@ -257,33 +265,6 @@ function watchViewers() {
 }
 
 /* ---------- Countdown ---------- */
-function startForecast() {
-  const target = Date.parse($('#forecast-target').dateTime);
-  const fields = ['days', 'hours', 'minutes', 'seconds'].map((unit) => $(`#forecast-${unit}`));
-  let timer;
-  const tick = () => {
-    const seconds = Math.max(0, Math.ceil((target - Date.now()) / 1000));
-    const units = [Math.floor(seconds / 86400), Math.floor(seconds / 3600) % 24, Math.floor(seconds / 60) % 60, seconds % 60];
-    fields.forEach((field, i) => {
-      const digit = String(units[i]).padStart(2, '0');
-      if (field.textContent !== digit) field.textContent = digit;
-    });
-    if (seconds === 0) {
-      $('#forecast-status').textContent = 'Review due · awaiting new test results';
-      $('#forecast-live').hidden = true;
-      clearInterval(timer);
-      document.removeEventListener('visibilitychange', tick);
-    }
-    return seconds;
-  };
-
-  if (tick()) {
-    $('#forecast-live').hidden = false;
-    timer = setInterval(tick, 250);
-    document.addEventListener('visibilitychange', tick);
-  }
-}
-
 function startCountdown(exe) {
   clearInterval(countdownTimer);
   const box = $('#countdown');

@@ -1,4 +1,4 @@
-// The scout pipeline (runs every 3 hours). Pure data-in / data-out: the caller loads and saves tracker.json.
+// The on-demand scout pipeline. Pure data-in / data-out: the caller loads and saves tracker.json.
 // Runs in Node (GitHub Actions) and in a browser (local testing).
 import { scoreEffort, overall, MAX_SCORE, RANK_RUBRIC } from '../../assets/js/scoring.js';
 import * as core from './core.mjs';

@@ -732,20 +732,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .forecast-head .kicker { color: #ffbcdb; margin: 0 0 8px; }
 .forecast-head h2 { max-width: 12ch; margin: 0; font-size: clamp(2rem, 6.25vw, 5.5rem); line-height: .93; letter-spacing: -.045em; text-wrap: balance; text-shadow: 0 4px 27px #100919; }
 .forecast-chip { color: #ffe6c6; background: #211329dd; border: 1px solid #e0a887a6; border-radius: 999px; padding: 4px 12px; font-size: .82rem; }
-.forecast-clock { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(5px, 1.7vw, 19px); margin: clamp(15px, 3vw, 32px) 0 15px; }
-.forecast-clock div {
-  position: relative;
-  text-align: center;
-  padding: clamp(10px, 2.3vw, 25px) 2px;
-  background: linear-gradient(173deg, #40213be8, #160d20f5 76%);
-  border: 1px solid #f6b6d66e;
-  border-radius: clamp(8px, 1.5vw, 16px);
-  box-shadow: inset 0 2px #ffbee24a, 0 10px 25px #10081959;
-}
-.forecast-clock strong { display: block; font: 800 clamp(1.65rem, 7vw, 6rem)/1 var(--mono); letter-spacing: -.065em; font-variant-numeric: tabular-nums; color: #fff1e5; }
-.forecast-clock div:last-child strong { color: #ffafd6; }
-.forecast-clock small { display: block; margin-top: 6px; font-size: clamp(.7rem, 1.8vw, 1rem); color: #f0d9ec; }
-.forecast-date { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; margin: 0 0 10px; color: #f1d8ea; }
+.forecast-date { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; margin: 18px 0 10px; color: #f1d8ea; }
 .forecast-date time { margin-right: auto; font-weight: 800; color: #fff3db; }
 .forecast-goal, .forecast-method { max-width: 90ch; color: #f0e3ef; }
 .forecast-goal { margin: 0 0 13px; }
@@ -788,38 +775,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .watch-details summary { cursor: pointer; }
 .watch-details .play-checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-.forecast-badges { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
-.forecast-live {
-  display: inline-flex;
-  align-items: center;
-  gap: .65rem;
-  padding: .55rem .95rem;
-  border: 1px solid #4de59e;
-  border-radius: 999px;
-  background: #092d23;
-  color: #b5ffda;
-  font-size: .95rem;
-  font-weight: 800;
-  letter-spacing: .075em;
-  text-transform: uppercase;
-}
-.forecast-live[hidden] { display: none; }
-.forecast-live-dot {
-  width: .8rem;
-  height: .8rem;
-  flex: 0 0 auto;
-  border-radius: 50%;
-  background: #65ffa9;
-  box-shadow: 0 0 0 .23rem #65ffa935, 0 0 .85rem #65ffa9;
-}
 .forecast-refresh { margin: -.2rem 0 .9rem; color: #e0d1eb; font-size: .88rem; }
 .fps-status { margin: .75rem 0; font-weight: 700; }
 
-.forecast-previous { display: grid; gap: 3px; margin-top: 18px; color: #ead6e8; font-size: .78rem; }
-.forecast-previous s { font-family: var(--mono); }
-.forecast-previous time { margin-inline-start: .45rem; }
-.forecast-clock div { background: linear-gradient(160deg, #174d3b, #102b26 78%); border-color: #5cd99a99; box-shadow: inset 0 2px #b8ffd642, 0 8px 24px #0a231b9e; }
-.forecast-clock strong, .forecast-clock div:last-child strong { color: #adffcb; text-shadow: 0 0 19px #3fe98977; }
-.forecast-clock small { color: #dbf9e8; }
 .forecast-card .forecast-date time { color: #c5ffdc; }
 .forecast-head h2 { color: #ceffe1; }

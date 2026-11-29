@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:28:34.948Z",
+  "updated": "2026-11-29T04:20:39Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,48 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-29-vi-br-launcher-laptop-benchmarks",
+      "date": "2026-11-29",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Public release notes and documented laptop playtests",
+      "title": "VI-BR-PORT ships its first launcher as laptop tests report 8–12 FPS medians",
+      "dek": "The launcher prepares shaders and applies presets. Separate 1080p tests report a 7.9 FPS median on an RTX 5070 Ti Laptop GPU and 12 FPS on an RTX 4060 Laptop GPU.",
+      "body": [
+        "VI-BR-PORT published its first launcher on November 28. It prepares shaders and applies game presets. A separate engine preview includes shader and memory changes. The maintainers say the preview has yet to complete full in-game testing.",
+        "One contributor documented a 12-minute, 18-second Windows session on an RTX 5070 Ti Laptop GPU using the Series S profile at 1080p. The test included cutscenes, the boat sequence and gameplay on foot after landing. The runtime logged a 7.9 FPS median and a 9.6 FPS mean across the full session. The tester closed the window after going ashore. The log provides no boat-only average.",
+        "A separate RTX 4060 Laptop GPU test logged a 12 FPS median over six minutes and 11 seconds, with 9–12 FPS on the street. A frame-generation example on that machine showed 9 rendered FPS and 20 displayed FPS. The two laptop results used different scenes and settings, so they do not establish which GPU is faster.",
+        "Separately, fxceless published a revision that enables ray tracing by default and corrects shallow-water lighting. The commit reports about 15 FPS on an RTX 4070 at a pier. It gives no timed run for that scene. Neither set of reports meets the tracker’s target of extended play around 30 rendered FPS, repeated on a second PC."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · VI-BR-PORT",
+          "title": "First launcher and release notes",
+          "url": "https://github.com/edsuuu/VI-BR-PORT/releases/tag/v0.1.0"
+        },
+        {
+          "outlet": "GitHub · VI-BR-PORT",
+          "title": "Engine preview notes",
+          "url": "https://github.com/edsuuu/VI-BR-PORT/releases/tag/dev-engine-v0.1.0"
+        },
+        {
+          "outlet": "GitHub · VI-BR-PORT",
+          "title": "RTX 5070 Ti Laptop GPU playthrough",
+          "url": "https://github.com/edsuuu/VI-BR-PORT/pull/6/files"
+        },
+        {
+          "outlet": "GitHub · VI-BR-PORT",
+          "title": "RTX 4060 Laptop GPU test and frame generation",
+          "url": "https://github.com/edsuuu/VI-BR-PORT/pull/7/files"
+        },
+        {
+          "outlet": "GitHub · fxceless",
+          "title": "Shallow-water lighting revision and RTX 4070 observation",
+          "url": "https://github.com/fxceless/victory-fork/commit/368967f8fea2a982cea134c5a051b2afe7d9fc8f"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-cool-fox-public-continuation",
       "date": "2026-11-28",
