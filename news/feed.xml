@@ -5,8 +5,16 @@
   <link>https://axxcodes.github.io/VICEPULSE/news/</link>
   <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 28 Nov 2026 22:30:44 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 00:14:44 GMT</lastBuildDate>
   <atom:link href="https://axxcodes.github.io/VICEPULSE/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>XCL brings its NVIDIA world-rendering work into the main branch</title>
+    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-28-xcl-nvidia-main-integration.html</link>
+    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-28-xcl-nvidia-main-integration.html</guid>
+    <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    <category>Port</category>
+    <description>The updated status table reports about 5 FPS in the 3D world on an RTX 5090. Menus and loading are included in the separate 14 FPS average.</description>
+  </item>
   <item>
     <title>foxhound v0.8 restores GTA VI radio and phone audio</title>
     <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-28-foxhound-v08-audio-cutscenes.html</link>
@@ -238,14 +246,6 @@
     <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
     <category>Port</category>
     <description>A community tracker reports character movement and partial shader rendering in a private Windows build. It also reports progress on Five Star Recomp.</description>
-  </item>
-  <item>
-    <title>GTA VI PC footage shows sunlight and working lamps</title>
-    <link>https://axxcodes.github.io/VICEPULSE/news/2026-11-24-gta-vi-pc-lighting-footage.html</link>
-    <guid isPermaLink="true">https://axxcodes.github.io/VICEPULSE/news/2026-11-24-gta-vi-pc-lighting-footage.html</guid>
-    <pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
-    <category>Port</category>
-    <description>A new 17-second clip shows bright light on Lucia and visible ceiling lamps, while much of the room stays almost black. The exact build is unconfirmed.</description>
   </item>
 </channel>
 </rss>

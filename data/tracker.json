@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:30:44.831Z",
+  "updated": "2026-11-29T00:14:44.762Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,33 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-28-xcl-nvidia-main-integration",
+      "date": "2026-11-28",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Merged pull request and public status table",
+      "title": "XCL brings its NVIDIA world-rendering work into the main branch",
+      "dek": "The updated status table reports about 5 FPS in the 3D world on an RTX 5090. Menus and loading are included in the separate 14 FPS average.",
+      "body": [
+        "XCL merged its NVIDIA development branch into main on November 28. The merge brings its 16 GB graphics-memory model and shader preparation work onto the public main branch. The README now credits the merged work with getting the newer retail title it tracks, understood to be GTA VI, into a partially drawn 3D world.",
+        "The project reports about 5 FPS in the world on an RTX 5090. The separate 14 FPS average covers an entire five-minute run, including menus and loading. The 30 FPS figure applies to the menus. The report supplies no generated-frame breakdown or timed run with confirmed player control.",
+        "The README says the minimap and other mesh pipelines still fail and the build runs only briefly in the world. A separate RTX 5070 Ti test documented with the merge used cold caches and reached different stages on each revision, so it cannot establish a like-for-like FPS improvement.",
+        "VICEPULSE updated XCL’s Race entry to record the partial world rendering on main. VIctory-NVIDIA still leads at 90%. The next evidence review is November 29 at 8 p.m. Martinique time. December 1–7 remains a low-confidence watch window for a qualifying community build, and the release date is unknown."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · XCL",
+          "title": "Main-branch status and RTX 5090 readings",
+          "url": "https://github.com/xcl-dev/xcl/blob/b10cc4c6766adc947c2054ada4a2af98be15108d/README.md"
+        },
+        {
+          "outlet": "GitHub · XCL",
+          "title": "November 28 NVIDIA integration merge and test notes",
+          "url": "https://github.com/xcl-dev/xcl/pull/3203"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-foxhound-v08-audio-cutscenes",
       "date": "2026-11-28",
@@ -2286,16 +2313,14 @@
       "tier": "tracked",
       "approach": "Compatibility layer",
       "target": "Any Xbox Series game",
-      "summary": "Wine-style layer running game code natively. On its main branch GTA VI gets past its menus into the world for several testers, but the screen stays on a loading spinner and a GPU watchdog ends the run. Unverified.",
+      "summary": "XCL’s main branch now includes the NVIDIA development work. Its README reports a partially drawn 3D world at about 5 FPS on an RTX 5090.",
       "highlights": [
-        "Several testers' runs reach GTA VI's world: the game's own state reads \"Game Running\", peds and vehicles spawned",
-        "Menus at 30 fps; past them the intro video plays and the world streams in",
-        "All 26,698 RDNA2 programs in GTA VI's shader pack become HLSL; samples compile to DXIL"
+        "November 28 NVIDIA integration is on main",
+        "Project reports 30 FPS in the menus and about 5 FPS in the 3D world"
       ],
       "blockers": [
-        "In the world the screen stays on a loading spinner; no picture of gameplay yet",
-        "The game's GPU watchdog ends each run 3 to 14 minutes in, on AMD and NVIDIA",
-        "Pipeline builds fall behind at world load, and BCPack-compressed textures aren't decoded yet"
+        "The world picture is incomplete, with refused mesh pipelines and a missing minimap",
+        "The maintainer reports limited time in the world and gives no confirmed player-control run"
       ],
       "groundwork": {
         "loader": 0.9,
@@ -2308,7 +2333,7 @@
         "loads": 1,
         "boots": 1,
         "menu": 1,
-        "world": 0.5,
+        "world": 1,
         "playable": 0,
         "story": 0,
         "render": 0,
@@ -2321,18 +2346,26 @@
         "forks": 1217,
         "openIssues": 1980,
         "createdAt": "2026-11-20T20:03:21Z",
-        "pushedAt": "2026-11-27T16:16:53Z",
+        "pushedAt": "2026-11-29T00:08:21Z",
         "commits7d": 100,
         "archived": false,
         "missing": false,
         "mentions7d": 1
       },
-      "assessedAt": "2026-11-24",
+      "assessedAt": "2026-11-28",
       "assessedBy": "claude",
       "readmeSha": "60109b4e46f226fc14b0d0c0a170ba03f6d3b57f762c4c4c710234a730ad99c7",
       "claims": [],
       "readmeChangedAt": "2026-11-24",
-      "raceScore": 35
+      "raceScore": 35,
+      "fpsNote": "About 5 FPS reported in the world. The separate 14 FPS average includes menus and loading. Frame generation is unspecified.",
+      "evidence": "Public status table and merged pull request",
+      "checked": "Public repository and reported RTX 5090 benchmark",
+      "link": "news/2026-11-28-xcl-nvidia-main-integration.html",
+      "proof": {
+        "label": "Merged NVIDIA work and test notes",
+        "url": "https://github.com/xcl-dev/xcl/pull/3203"
+      }
     },
     {
       "id": "scarlettx",
