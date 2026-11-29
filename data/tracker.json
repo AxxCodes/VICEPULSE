@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:14:44.762Z",
+  "updated": "2026-11-29T02:28:34.948Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,38 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-28-cool-fox-public-continuation",
+      "date": "2026-11-28",
+      "category": "Port",
+      "by": "sources",
+      "checked": "Public release, repository credits and packaging changes",
+      "title": "Public cool_fox continuation ships with a checksum and build provenance",
+      "dek": "DoubleGhosty’s project credits CGBJ and ships compatibility and packaging updates. The release provides no fresh gameplay FPS benchmark.",
+      "body": [
+        "DoubleGhosty’s public cool_fox repository credits codec-d and CGBJ for the runtime it builds on. The original codec-d repository still returns HTTP 404. The continuation published v2026.11.29.02 late on November 28 in Martinique, already November 29 UTC. The release includes a change intended to fix a start-up crash under Proton and a texture setting for 8 GB cards.",
+        "The maintainer reported that Microsoft Defender quarantined the previous archive. The new package removes PowerShell scripts from the archive and launchers. The release page lists a SHA-256 checksum, and the workflow adds GitHub build provenance. The maintainer’s report gives no Defender retest for the new archive. A checksum identifies the package and build provenance records how it was built.",
+        "The two releases provide no fresh timed gameplay benchmark. CGBJ’s earlier 25 FPS was a community-reported result on a different build. The continuation’s configurable frame-rate limits are settings. It has yet to publish rendered, generated or displayed FPS for this release.",
+        "The public continuation joins the VICEPULSE Watchlist. VIctory-NVIDIA still leads the Race at 90%. The next evidence review is November 29 at 8 p.m. Martinique time. December 1–7 remains a low-confidence watch window for a qualifying community build, and the release date is unknown."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · cool_fox",
+          "title": "Public release notes and checksum listing",
+          "url": "https://github.com/DoubleGhosty/cool_fox/releases/tag/v2026.11.29.02"
+        },
+        {
+          "outlet": "GitHub · cool_fox",
+          "title": "Packaging changes and antivirus report",
+          "url": "https://github.com/DoubleGhosty/cool_fox/pull/160"
+        },
+        {
+          "outlet": "GitHub · cool_fox",
+          "title": "Repository documentation and credits",
+          "url": "https://github.com/DoubleGhosty/cool_fox/blob/a677cd3e909f95ce991c985b0048081de1373ce0/README.md"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-xcl-nvidia-main-integration",
       "date": "2026-11-28",
@@ -4385,6 +4417,38 @@
       "proof": {
         "label": "Radeon 780M run report",
         "url": "https://github.com/arnoudstorm/VIctory-cycle-vi/blob/6079cae4adfa81c1a603508662dd1e583d1a4009/docs/laptop-780m-2026-11-28.md#final-cycle-round-26-free-ram-then-the-paging-aware-guard"
+      }
+    },
+    {
+      "id": "cool-fox-doubleghosty",
+      "name": "cool_fox (DoubleGhosty)",
+      "repo": "DoubleGhosty/cool_fox",
+      "branch": "main",
+      "tier": "watchlist",
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "summary": "Public continuation that credits CGBJ’s runtime. The latest release lists a checksum and includes changes for Proton and 8 GB cards.",
+      "highlights": [
+        "Public source and release notes identify the packaging and compatibility changes"
+      ],
+      "blockers": [
+        "The release supplies no dated gameplay FPS or crash-free playtest for this build"
+      ],
+      "verification": "self-reported",
+      "assessedAt": "2026-11-28",
+      "assessedBy": "manual",
+      "checked": "Public release and repository credits",
+      "link": "news/2026-11-28-cool-fox-public-continuation.html",
+      "proof": {
+        "label": "Public release notes",
+        "url": "https://github.com/DoubleGhosty/cool_fox/releases/tag/v2026.11.29.02"
+      },
+      "stats": {
+        "stars": 1123,
+        "forks": 505,
+        "openIssues": 27,
+        "createdAt": "2026-11-26T08:48:31Z",
+        "pushedAt": "2026-11-29T02:13:44Z"
       }
     }
   ],
