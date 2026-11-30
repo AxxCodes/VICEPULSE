@@ -69,12 +69,12 @@ function shell({ title, description, canonical, ogType = 'website', image, image
       </nav>
     </div>
   </header>
+  ${sponsorCard}
 
   <main class="wrap page">
 ${main}
   </main>
 
-  ${sponsorCard}
 
   <footer class="footer">
     <div class="wrap footer-inner">
