@@ -193,7 +193,7 @@
   "method.fine1": "Só conta o FPS em jogo. Sustentar 30 FPS exige evidências próprias e o tempo sem travar é medido em relação a uma sessão de 30 minutos.",
   "method.fine2": "Mantém um projeto e acha que a pontuação está errada? Abra uma issue com um link para as suas evidências.",
   "method.pts": "{n} pts",
-  "footer.disclaimer": "Rastreador feito por fãs. Sem afiliação ou endosso da Rockstar Games, Take-Two ou Microsoft. Grand Theft Auto e as marcas relacionadas pertencem aos seus donos. Nenhum arquivo do jogo, chave ou executável é hospedado ou indicado aqui.",
+  "footer.disclaimer": "Rastreador feito por fãs. Sem afiliação ou endosso da Rockstar Games, Take-Two ou Microsoft. Grand Theft Auto e as marcas relacionadas pertencem aos seus donos. A VICEPULSE não distribui arquivos do jogo, executáveis nem chaves.",
   "footer.data": "Dados:",
   "footer.dataTail": ", atualizados após revisões manuais.",
   "footer.scoutRun": "Última execução do robô de busca {ago}",

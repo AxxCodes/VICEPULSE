@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:33:53Z",
+  "updated": "2026-11-30T18:51:37Z",
   "site": {
     "title": "VICEPULSE",
     "heroImage": "assets/img/vice-night.webp"
@@ -15,6 +15,48 @@
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
   "news": [
+    {
+      "id": "2026-11-30-gpu-benchmarks-and-hardware-ray-tracing",
+      "date": "2026-11-30",
+      "category": "Port",
+      "by": "sources",
+      "checked": "November 30 release notes and linked community benchmarks",
+      "title": "VIctory-NVIDIA adds hardware ray tracing as PortWatch logs new GPU tests",
+      "dek": "An RTX 5070 test reports about 9–10 FPS with hardware ray tracing. New reports show how rendered FPS compares with frame-generated output.",
+      "body": [
+        "VIctory-NVIDIA’s November 30 release adds optional DXR hardware ray tracing. On one RTX 5070 at native 1440p with the Series X profile, the maintainer reported about 9–10 FPS with DXR enabled and 17.5–18.4 FPS with ray tracing off. The new ray-tracing result uses different settings from the previous day’s DLSS-assisted report.",
+        "PortWatch’s November 30 evidence check highlights a scorpion-emu town run on a 6 GB RTX 2060. The fork’s developer measured 8.5 rendered FPS and 17.1 displayed FPS over three minutes at 1440p output with DLSS Performance and FSR 3 frame generation.",
+        "PortWatch also records 23.9 rendered FPS and 47.9 displayed FPS in one VIctory-NVIDIA capture on an RTX 4080 SUPER. An RX 9060 XT player reported 25–40 displayed FPS with 2× frame generation and supplied no base frame count. These reports cover different builds, settings and scenes.",
+        "VICEPULSE keeps December 8–21 as its low-confidence window for an unofficial public build meeting the tracker’s stability criteria. The November 30 tests add useful coverage across hardware. A qualifying result still requires at least 30 crash-free minutes around 30 rendered FPS through heavier gameplay on two PCs using the same public revision."
+      ],
+      "sources": [
+        {
+          "outlet": "GitHub · VIctory-NVIDIA",
+          "title": "November 30 release and native 1440p test",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.30.01"
+        },
+        {
+          "outlet": "PortWatch VI",
+          "title": "November 30 evidence roundup",
+          "url": "https://portwatchvi.com/updates"
+        },
+        {
+          "outlet": "GitHub · PortWatch submissions",
+          "title": "scorpion-emu RTX 2060 report and follow-ups",
+          "url": "https://github.com/4lwayz/portwatch-vi/issues/338"
+        },
+        {
+          "outlet": "GitHub · PortWatch submissions",
+          "title": "VIctory-NVIDIA RTX 4080 SUPER captures",
+          "url": "https://github.com/4lwayz/portwatch-vi/issues/336"
+        },
+        {
+          "outlet": "Reddit · player report",
+          "title": "RX 9060 XT frame-generation report",
+          "url": "https://www.reddit.com/r/pcmasterrace/comments/1y8cpla/gta_6_running_at_2540_fps_on_rx_9060_xt_16_gb_and/"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-victory-nvidia-ray-tracing",
       "date": "2026-11-29",
@@ -4128,8 +4170,8 @@
         "commits7d": 100,
         "mentions7d": 1
       },
-      "summary": "November 29 release reports 25+ FPS in ray-traced play on an RTX 5070 with DLSS.",
-      "fpsNote": "Earlier 20 FPS assessment. New ray-tracing result is 25+ FPS, with no generated-frame breakdown.",
+      "summary": "November 30 release adds hardware ray tracing. Its RTX 5070 native 1440p test reports 17.5–18.4 FPS with RT off and about 9–10 FPS with DXR on.",
+      "fpsNote": "Earlier 20 FPS assessment. The November 30 native 1440p test reports 17.5–18.4 FPS without ray tracing and about 9–10 FPS with DXR.",
       "sessionNote": "The RTX 4070 test ran for 25 minutes. The tester did not specify crash behavior or frame generation for that run.",
       "highlights": [
         "Public project benchmark specifies test hardware and settings",
@@ -4137,21 +4179,22 @@
         "The fxceless maintainer reports about 17 FPS at 1440p on an RTX 4070 in a 25-minute open-world test",
         "Release v2026.11.27.8 improves lighting and texture rendering. Its maintainer warns of lower FPS.",
         "November 28 release adds in-game mouse and keyboard rebinding and sensitivity adjustment",
-        "New ray-tracing result is scoped to the maintainer’s test."
+        "New ray-tracing result is scoped to the maintainer’s test.",
+        "November 30 release adds optional DXR hardware ray tracing."
       ],
       "blockers": [
-        "The 25+ FPS result has no timed route or generated-frame breakdown.",
-        "Heavy scenes and a repeat on a second PC still need timed testing."
+        "The native 1440p route remains below 30 FPS with or without DXR.",
+        "Timed results on two PCs running the same public revision are still needed."
       ],
       "verification": "self-reported",
-      "checked": "Public release notes",
+      "checked": "Public release notes and PortWatch tester reports",
       "evidence": "Maintainer’s opening-room benchmark, community reporting and a separate timed open-world test by the fxceless maintainer",
-      "assessedAt": "2026-11-29",
+      "assessedAt": "2026-11-30",
       "assessedBy": "manual",
-      "link": "news/2026-11-29-victory-nvidia-ray-tracing.html",
+      "link": "news/2026-11-30-gpu-benchmarks-and-hardware-ray-tracing.html",
       "proof": {
-        "label": "November 29 maintainer release notes",
-        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01"
+        "label": "November 30 release notes and test route",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.30.01"
       },
       "visuals": {
         "color": 0.8,

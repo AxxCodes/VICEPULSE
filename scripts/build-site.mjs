@@ -8,6 +8,8 @@ import { esc } from '../assets/js/news-shared.js';
 import { dirname, join } from 'node:path';
 import { buildSite, changedUrls, indexNowPayload } from './lib/site-build.mjs';
 
+import { sponsorCard } from './lib/sponsor.mjs';
+
 const args = process.argv.slice(2);
 const local = args.includes('--local');
 const out = args.find((arg) => !arg.startsWith('--')) || '_site';
@@ -26,14 +28,14 @@ if (local) {
 
 const data = JSON.parse(await readFile('data/tracker.json', 'utf8'));
 const { files, entries } = buildSite(data, { siteUrl, indexNowKey });
-if (siteUrl) {
-  const home = await readFile('index.html', 'utf8');
+if (local || siteUrl) {
+  const home = (await readFile('index.html', 'utf8')).replace('<!-- sponsor-card -->', sponsorCard);
   const url = esc(siteUrl);
-  const metadata = [
+  const metadata = siteUrl ? [
     `  <link rel="canonical" href="${url}">`,
     `  <meta property="og:url" content="${url}">`,
     `  <meta property="og:image" content="${url}assets/img/social.jpg">`,
-  ].join('\n');
+  ].join('\n') : '';
   await writeFile(join(out, 'index.html'), home.replace('</head>', `${metadata}\n</head>`));
 }
 

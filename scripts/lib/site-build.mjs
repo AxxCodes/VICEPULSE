@@ -5,6 +5,8 @@
 
 import { verificationBadge, esc, NEWS_ID_RE, articlePath, coverHtml, storyImageUrl, storyVideoHtml } from '../../assets/js/news-shared.js';
 
+import { sponsorCard } from './sponsor.mjs';
+
 const SITE_NAME = 'VICEPULSE';
 const articleUrl = (n, siteUrl) => siteUrl
   ? `${siteUrl}${articlePath(n)}`
@@ -72,11 +74,13 @@ function shell({ title, description, canonical, ogType = 'website', image, image
 ${main}
   </main>
 
+  ${sponsorCard}
+
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
         <a class="brand brand-sm" href="../"><span>VICE<b>PULSE</b></span></a>
-        <p>Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. No game files, keys or executables are hosted or linked here.</p>
+        <p>Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. VICEPULSE does not distribute game files, executables or keys.</p>
       </div>
       <div class="footer-meta">
         <p><a href="../">See the GTA VI PC progress tracker.</a></p>

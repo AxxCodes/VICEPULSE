@@ -155,15 +155,34 @@
           </div>
           <span class="forecast-chip">Dec 8–21 forecast · low confidence</span>
         </header>
-        <p class="forecast-date"><span>Evidence last reviewed</span> <time id="forecast-reviewed" datetime="2026-11-29T15:33:53Z">November 29, 15:33 UTC</time></p>
+        <p class="forecast-date"><span>Evidence last reviewed</span> <time id="forecast-reviewed" datetime="2026-11-30T18:51:37Z">November 30, 18:51 UTC</time></p>
         <p class="forecast-goal">We’re tracking a public build that can hold around 30 rendered FPS through extended gameplay on more than one PC. Evidence reviews are posted manually.</p>
         <details class="forecast-method">
           <summary>What would establish stability?</summary>
-          <p><a href="news/2026-11-29-victory-nvidia-ray-tracing.html">VIctory-NVIDIA reports 25+ FPS with ray tracing</a>, and foxhound’s new opening test took 33.5 ms per frame at the median. An earlier <a href="news/2026-11-28-foxhound-driving-test-victory-input.html">scripted drive</a> approached 30 rendered FPS for about 20 minutes on one PC. Heavier gameplay in a separate test ran at 16–21 FPS.</p>
+          <p><a href="news/2026-11-30-gpu-benchmarks-and-hardware-ray-tracing.html">The November 30 native 1440p test</a> reported 17.5–18.4 FPS on an RTX 5070 with ray tracing off and about 9–10 FPS with hardware ray tracing. Earlier foxhound telemetry approached 30 rendered FPS over 20 minutes of scripted driving on one PC.</p>
           <p>December 8–21 is our low-confidence window for a first qualifying public build on high-end hardware. It allows time for the current gains to carry over into heavier scenes and for testers to repeat the results. If slowdowns or crashes persist, the window could slip.</p>
           <p>We’ll look for at least 30 minutes of crash-free gameplay around 30 rendered FPS, including heavier scenes, on two PCs running the same public revision. Rockstar’s PC release date remains unknown.</p>
         </details>
       </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="latest-bench-title">
+      <div class="section-head">
+        <h2 id="latest-bench-title">Latest GPU tests</h2>
+        <a href="news/2026-11-30-gpu-benchmarks-and-hardware-ray-tracing.html">Read the November 30 update ↗</a>
+      </div>
+      <div class="bench-snapshot" role="region" aria-label="Recent community benchmarks" tabindex="0">
+        <table>
+          <caption>Community reports by GPU</caption>
+          <thead><tr><th scope="col">GPU and build</th><th scope="col">Rendered FPS</th><th scope="col">Displayed FPS</th><th scope="col">Test conditions</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">RTX 2060 · scorpion-emu</th><td>8.5</td><td>17.1</td><td>Three-minute town run, DLSS Performance, 2× frame generation</td></tr>
+            <tr><th scope="row">RTX 4080 SUPER · VIctory-NVIDIA</th><td>23.9</td><td>47.9</td><td>Single in-world capture</td></tr>
+            <tr><th scope="row">RX 9060 XT · Crossducking</th><td>Unreported</td><td>25–40</td><td>Player report, 2× frame generation</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sub">Test scenes and settings vary by report.</p>
     </section>
 
     <section class="wrap tracker-overview" aria-labelledby="ov-title">
@@ -372,11 +391,13 @@
     </section>
   </main>
 
+  <!-- sponsor-card -->
+
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
         <a class="brand brand-sm" href="#top"><img class="brand-mark" src="assets/img/vice-mark.svg" width="32" height="32" alt=""><span>VICE<b>PULSE</b></span></a>
-        <p data-i18n="footer.disclaimer">Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. No game files, keys or executables are hosted or linked here.</p>
+        <p data-i18n="footer.disclaimer">Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. VICEPULSE does not distribute game files, executables or keys.</p>
       </div>
       <div class="footer-meta">
         <p><span data-i18n="footer.data">Data:</span> <a href="data/tracker.json">tracker.json</a><span data-i18n="footer.dataTail">, updated after manual reviews.</span></p>

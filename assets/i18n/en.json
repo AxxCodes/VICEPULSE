@@ -165,7 +165,7 @@
   "method.fine1": "Only gameplay FPS counts. Sustained 30 FPS needs its own evidence, and crash-free play is measured separately against a 30-minute session.",
   "method.fine2": "Maintain a project and think it's mis-scored? Open an issue with a link to your evidence.",
   "method.pts": "{n} pts",
-  "footer.disclaimer": "Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. No game files, keys or executables are hosted or linked here.",
+  "footer.disclaimer": "Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. VICEPULSE does not distribute game files, executables or keys.",
   "footer.data": "Data:",
   "footer.dataTail": ", updated after manual reviews.",
   "footer.scoutRun": "Last scout run {ago}",
