@@ -24,6 +24,7 @@
   <link rel="preload" as="image" href="assets/img/vice-night.webp" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/vicepulse.css">
+  <link rel="stylesheet" href="assets/css/motion.css">
   <script src="assets/js/theme.js"></script>
   <script type="module" src="assets/js/app.js"></script>
   <link rel="canonical" href="https://axxcodes.github.io/VICEPULSE/">
@@ -139,6 +140,7 @@
           <div class="readiness-track" id="hero-readiness-track" role="progressbar" aria-labelledby="hero-readiness-title" aria-valuemin="0" aria-valuemax="100">
             <span class="readiness-fill"></span>
           </div>
+          <div class="meter-scale" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
           <ol class="readiness-phases" id="readiness-phases"></ol>
           <p class="readiness-method" data-i18n="readiness.method">The percentages below are score weights. Every check can earn credit independently.</p>
         </section>
@@ -206,6 +208,7 @@
         <div class="score-track readiness-track" id="score-track" role="progressbar" aria-labelledby="ov-title" aria-valuemin="0" aria-valuemax="100">
           <span id="score-fill" class="readiness-fill"></span>
         </div>
+          <div class="meter-scale" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
         <div class="leader-checks" id="leader-checks"></div>
         <div class="ov-stats">
             <div class="ov-stat"><b id="ov-stage">-</b><small data-i18n="ov.furthest">Furthest milestone</small></div>

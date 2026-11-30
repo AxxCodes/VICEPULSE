@@ -52,6 +52,7 @@ function shell({ title, description, canonical, ogType = 'website', image, image
   <link rel="alternate" type="application/rss+xml" title="VICEPULSE news" href="feed.xml">
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/vicepulse.css">
+  <link rel="stylesheet" href="../assets/css/motion.css">
   <script src="../assets/js/theme.js"></script>${head}
 </head>
 <body class="page-news">
