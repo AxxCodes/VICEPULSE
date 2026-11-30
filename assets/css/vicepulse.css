@@ -802,3 +802,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .bench-snapshot th, .bench-snapshot td { padding: .65rem .6rem; border-bottom: 1px solid #f1c8ec36; vertical-align: top; }
 .bench-snapshot caption { text-align: left; font-weight: 750; padding-bottom: .6rem; }
 .bench-snapshot:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.hero .answer { color:#ffb591; text-shadow:0 2px 12px #231028; }
+.hero-copy h1 { text-wrap:balance; max-width:18ch; }
+.hero-actions .hero-text-link { padding:.48rem .85rem; border:1px solid #efc3e185; border-radius:999px; background:#23152caf; color:#fff2fb; }
+.hero-actions .hero-text-link:is(:hover,:focus-visible) { background:#56324f; }
+.section-head { border-image:linear-gradient(90deg,#eb866d,#b55d9e 26%,var(--line-2) 65%) 1; }
+.section-head h2 { text-wrap:balance; }
+.story { overflow:hidden; border-radius:18px; }
+.story:focus-visible { outline:3px solid var(--accent-text); outline-offset:3px; }
+@media(hover:hover) { .story:hover .story-body h3 { text-decoration:underline; text-underline-offset:.16em; } }
+@media(max-width:680px) { .hero-actions { gap:8px; } .section-head h2 { font-size:clamp(1.9rem,8vw,2.7rem); } }
